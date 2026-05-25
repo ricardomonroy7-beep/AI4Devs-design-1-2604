@@ -1,6 +1,63 @@
-# Ignore in all directories
-**/.DS_Store
+# =========================================================================
+# .gitignore — AI4Devs-design-1-2604 (Module 4 · RMA)
+# Delivery for this module: LTI-RMA.md + prompts.md (root) + the master plan.
+# Everything else (scratch, specboot reference, local tooling) stays out.
+# =========================================================================
+
+# --- Secrets & credentials -----------------------------------------------
+# Never commit env files; document required keys in *.env.example instead.
 **/.env
-**/.env.example
+**/.env.local
+**/.env.*.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+**/credentials*
+**/secret*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# --- OS / editor noise ---------------------------------------------------
+**/.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# --- Dependencies / build artefacts --------------------------------------
 **/node_modules
+**/dist
+**/build
+**/.next
+**/.turbo
+**/coverage
+
+# --- Local AI-tooling configuration (per-developer, not for the repo) ----
+.claude/
+.cline/
+.clinerules/
+.cursor/
+.vscode/
+.idea/
+
+# --- Module-4 scratch (working files; not part of the deliverable) -------
+work/
+
+# --- Inherited from specboot template — local reference, not delivery ----
+# These files live alongside the project for technical coherence but are
+# NOT part of what this module hands in.
+docs/
+ai-specs/
+openspec/
+Activity.md
+prompts.pdf
+
+# --- Symlinks to docs/base-standards.md (would be broken without docs/) --
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+codex.md
+
+# --- Module prompt template (private) ------------------------------------
 **/prompts_master.md
